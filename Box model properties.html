@@ -1,0 +1,79 @@
+<html>
+
+<head>
+    <title>Box Model Properties.</title>
+    <style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f9f9f9;
+        margin: 40px;
+    }
+
+    h1 {
+        color: #333;
+    }
+
+    .box-demo {
+        margin: 30px 0;
+        padding: 20px;
+        background: #fff;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+    }
+
+    .box {
+        width: 300px;
+        margin: 20px auto;
+        padding: 30px;
+        border: 5px solid #4CAF50;
+        background: #e0f7fa;
+        color: #333;
+        box-sizing: content-box;
+    }
+
+    .box2 {
+        width: 300px;
+        margin: 20px auto;
+        padding: 30px;
+        border: 5px dashed #f44336;
+        background: #fff3e0;
+        color: #333;
+        box-sizing: border-box;
+    }
+
+    .label {
+        font-weight: bold;
+        margin-bottom: 8px;
+    }
+
+    </style>
+</head>
+
+<body>
+    <h1>CSS Box Model Properties</h1>
+    <p>The CSS box model is a fundamental concept that describes how elements are rendered on the page. It consists of:
+        <strong>content</strong>, <strong>padding</strong>, <strong>border</strong>, and <strong>margin</strong>.</p>
+
+    <div class="box-demo">
+        <div class="label">Example 1: <code>box-sizing: content-box</code></div>
+        <div class="box">
+            Gift<br>
+        </div>
+        <p>With <code>content-box</code>, width and height apply only to the content. Padding and border are added
+            outside.</p>
+    </div>
+
+    <div class="box-demo">
+        <div class="label">Example 2: <code>box-sizing: border-box</code></div>
+        <div class="box2">
+            Adongo<br>
+        </div>
+        <p>With <code>border-box</code>, width and height include padding and border.</p>
+    </div>
+
+    <h2>Box Model Diagram</h2>
+    <img src="css-box-model.png" alt="Box Model Diagram"
+        style="max-width:400px;display:block;margin:20px auto;">
+</body>
+
+</html>
